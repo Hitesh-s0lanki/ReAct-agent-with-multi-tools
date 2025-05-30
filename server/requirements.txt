@@ -1,0 +1,13 @@
+ipykernel
+python-dotenv
+langchain
+langgraph
+langchain_openai
+langchain_groq
+langchain_community
+fastapi
+tavily-python
+arxiv
+wikipedia
+uvicorn
+certifi
